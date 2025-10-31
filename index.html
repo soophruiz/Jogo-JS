@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classifique as Tecnologias - Início</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="welcome-screen active">
+            <div class="welcome-content">
+                  <div class="welcome-header">
+                        <h1>Classifique as Tecnologias</h1>
+                        <p>Teste seus conhecimentos em TI arrastando cada tecnologia para seu quadro correto</p>
+                </div>
+                
+                <div class="difficulty-cards">
+                    <div class="difficulty-card" data-level="easy">
+                        <div class="card-icon"></div>
+                        <h3>Fácil</h3>
+                        <p>8 tecnologias<br>Perfeito para iniciantes</p>
+                        <div class="card-badge">Recomendado</div>
+                    </div>
+                    
+                    <div class="difficulty-card" data-level="medium">
+                        <div class="card-icon"></div>
+                        <h3>Médio</h3>
+                        <p>15 tecnologias<br>Desafio equilibrado</p>
+                    </div>
+                    
+                    <div class="difficulty-card" data-level="hard">
+                        <div class="card-icon"></div>
+                        <h3>Difícil</h3>
+                        <p>25 tecnologias<br>Para os experts</p>
+                    </div>
+                </div>
+                
+                <div class="welcome-footer">
+                    <button id="start-game-btn" class="start-btn">
+                        <span>Iniciar Jogo</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="inicio.js"></script>
+</body>
+</html>
